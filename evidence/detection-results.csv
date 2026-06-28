@@ -1,0 +1,6 @@
+test_id,detection_name,data_source,event_id,mitre_technique,status,evidence
+TEST-01,Suspicious PowerShell Execution,Sysmon,1,T1059.001,Detected,screenshots/02-powershell-detection.png
+TEST-02,Encoded PowerShell Command,Sysmon,1,T1059.001 / T1027,Detected,screenshots/03-encoded-command-detection.png
+TEST-03,Scheduled Task Persistence,Sysmon,1,T1053.005,Detected,screenshots/04-scheduled-task-detection.png
+TEST-04,Suspicious Process Chain,Sysmon,1,T1059 / T1033,Detected,screenshots/05-process-chain-detection.png
+TEST-05,Network Utility Execution,Sysmon,1,T1105 / T1016,Detected,screenshots/06-network-utility-detection.png
