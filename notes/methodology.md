@@ -1,8 +1,8 @@
-\# Detection Engineering Methodology
+# Detection Engineering Methodology
 
 
 
-\## Overview
+## Overview
 
 
 
@@ -14,25 +14,25 @@ The lab uses Sysmon telemetry to generate and validate detections for suspicious
 
 
 
-\## Methodology
+## Methodology
 
 
 
-1\. Define the detection objective.
+1. Define the detection objective.
 
-2\. Generate safe test activity.
+2. Generate safe test activity.
 
-3\. Collect endpoint telemetry from Sysmon.
+3. Collect endpoint telemetry from Sysmon.
 
-4\. Validate relevant event IDs and command-line evidence.
+4. Validate relevant event IDs and command-line evidence.
 
-5\. Map the behavior to MITRE ATT\&CK.
+5. Map the behavior to MITRE ATT&CK.
 
-6\. Document the detection logic, test case, evidence, and security value.
+6. Document the detection logic, test case, evidence, and security value.
 
 
 
-\## Data Sources
+## Data Sources
 
 
 
@@ -50,7 +50,7 @@ The lab uses Sysmon telemetry to generate and validate detections for suspicious
 
 
 
-\## Security Engineering Value
+## Security Engineering Value
 
 
 

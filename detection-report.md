@@ -1,8 +1,8 @@
-\# Detection Engineering Lab Report
+# Detection Engineering Lab Report
 
 
 
-\## Executive Summary
+## Executive Summary
 
 
 
@@ -14,11 +14,11 @@ The lab validates detections for suspicious PowerShell execution, encoded PowerS
 
 
 
-The goal is to show how security engineers can create, test, validate, and document detections mapped to MITRE ATT\&CK.
+The goal is to show how security engineers can create, test, validate, and document detections mapped to MITRE ATT&CK.
 
 
 
-\## Lab Environment
+## Lab Environment
 
 
 
@@ -38,11 +38,11 @@ The goal is to show how security engineers can create, test, validate, and docum
 
 
 
-\## Detection Summary
+## Detection Summary
 
 
 
-| Test ID | Detection | Data Source | Event ID | MITRE ATT\&CK | Status |
+| Test ID | Detection | Data Source | Event ID | MITRE ATT&CK | Status |
 
 |---|---|---|---|---|---|
 
@@ -58,11 +58,11 @@ The goal is to show how security engineers can create, test, validate, and docum
 
 
 
-\## Key Findings
+## Key Findings
 
 
 
-\### Suspicious PowerShell Execution
+### Suspicious PowerShell Execution
 
 
 
@@ -70,7 +70,7 @@ PowerShell was executed with `-NoProfile` and `-ExecutionPolicy Bypass`, generat
 
 
 
-\### Encoded PowerShell Command
+### Encoded PowerShell Command
 
 
 
@@ -78,7 +78,7 @@ PowerShell was executed with `-EncodedCommand`, generating telemetry useful for 
 
 
 
-\### Scheduled Task Persistence
+### Scheduled Task Persistence
 
 
 
@@ -86,7 +86,7 @@ A scheduled task was created using `schtasks.exe`, generating process creation t
 
 
 
-\### Suspicious Process Chain
+### Suspicious Process Chain
 
 
 
@@ -94,7 +94,7 @@ PowerShell launched `cmd.exe`, which executed `whoami`, simulating post-exploita
 
 
 
-\### Network Utility Execution
+### Network Utility Execution
 
 
 
@@ -102,17 +102,17 @@ Network utilities such as `curl.exe` and `nslookup.exe` were executed to validat
 
 
 
-\## Security Engineering Value
+## Security Engineering Value
 
 
 
-This lab demonstrates how detections can be validated through repeatable testing. Each detection includes a test command, expected telemetry, MITRE ATT\&CK mapping, and screenshot evidence.
+This lab demonstrates how detections can be validated through repeatable testing. Each detection includes a test command, expected telemetry, MITRE ATT&CK mapping, and screenshot evidence.
 
 
 
-\## Conclusion
+## Conclusion
 
 
 
-The detection lab successfully validated multiple endpoint detection use cases using Sysmon telemetry. This project demonstrates practical detection engineering skills, including telemetry generation, detection validation, ATT\&CK mapping, and evidence-based reporting.
+The detection lab successfully validated multiple endpoint detection use cases using Sysmon telemetry. This project demonstrates practical detection engineering skills, including telemetry generation, detection validation, ATT&CK mapping, and evidence-based reporting.
 

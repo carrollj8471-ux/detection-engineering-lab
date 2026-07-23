@@ -1,8 +1,8 @@
-\# Detection: Suspicious Process Chain
+# Detection: Suspicious Process Chain
 
 
 
-\## Detection Objective
+## Detection Objective
 
 
 
@@ -10,21 +10,21 @@ Identify suspicious parent-child process relationships where PowerShell launches
 
 
 
-\## Data Source
+## Data Source
 
 
 
-\- Windows Sysmon
+- Windows Sysmon
 
-\- Sysmon Event ID 1: Process Creation
+- Sysmon Event ID 1: Process Creation
 
-\- Windows endpoint telemetry
+- Windows endpoint telemetry
 
-\- Wazuh Windows agent logs, if forwarded
+- Wazuh Windows agent logs, if forwarded
 
 
 
-\## Detection Logic
+## Detection Logic
 
 
 
@@ -32,7 +32,7 @@ Look for process creation events where PowerShell launches command-line interpre
 
 
 
-\## Suspicious Indicators
+## Suspicious Indicators
 
 
 
@@ -50,7 +50,7 @@ Look for process creation events where PowerShell launches command-line interpre
 
 
 
-\## MITRE ATT\&CK Mapping
+## MITRE ATT&CK Mapping
 
 
 
@@ -64,7 +64,7 @@ Look for process creation events where PowerShell launches command-line interpre
 
 
 
-\## Test Command
+## Test Command
 
 
 
